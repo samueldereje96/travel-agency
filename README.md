@@ -1,12 +1,20 @@
-# React + Vite
+# Jadoo travel landing page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A travel agency homepage built with React, Vite, and Tailwind CSS. Visitors can browse destination cards, read the booking steps, and see testimonials and partner logos.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Use Node.js 22.12 or newer and npm. From the repository root, run
 
-## Expanding the ESLint configuration
+```sh
+npm ci
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Open the URL printed by Vite. Run `npm run build` to generate the production files in `dist/` and `npm run preview` to inspect that build locally.
+
+## Explore the page
+
+Scroll from the [hero](src/Components/HeroSection.jsx) through the [destination cards](src/Components/Destination/Destination.jsx) and [booking guide](src/Components/Booking.jsx). Try a narrow browser window to inspect the layout. The [subscription form](src/Components/Contact.jsx) is a visual prototype.
+
+[App.jsx](src/App.jsx) defines the order of the sections. Edit [destination data](src/Components/Destination/data.js) or [testimonials](src/Components/Testimonial/data.js) to change the cards. Some components use direct `src/assets/` paths. Check those images in the production preview before publishing.
